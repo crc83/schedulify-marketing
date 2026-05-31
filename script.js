@@ -86,7 +86,7 @@ const observer = new IntersectionObserver(function(entries) {
 // Observe elements for animation
 document.addEventListener('DOMContentLoaded', function() {
     const animatedElements = document.querySelectorAll(
-        '.feature-card, .step, .benefit-item, .contact-item'
+        '.feature-card, .step, .benefit-item, .contact-item, .showcase-item'
     );
 
     animatedElements.forEach((el, index) => {
@@ -112,50 +112,6 @@ window.addEventListener('scroll', function() {
         header.style.boxShadow = '0 2px 8px rgba(0, 0, 0, 0.1)';
     }
 });
-
-// ==========================================
-// Video Placeholder Click Handler
-// ==========================================
-document.addEventListener('DOMContentLoaded', function() {
-    const videoPlaceholder = document.querySelector('.video-placeholder');
-
-    if (videoPlaceholder) {
-        videoPlaceholder.addEventListener('click', function() {
-            // This will be used when the YouTube video is ready
-            // For now, just add a subtle animation
-            this.style.transform = 'scale(0.98)';
-            setTimeout(() => {
-                this.style.transform = 'scale(1)';
-            }, 200);
-        });
-
-        videoPlaceholder.style.cursor = 'pointer';
-        videoPlaceholder.style.transition = 'transform 0.2s ease';
-    }
-});
-
-// ==========================================
-// YouTube Video Integration (for when video is ready)
-// ==========================================
-/**
- * To integrate YouTube video:
- * 1. Upload your video to YouTube
- * 2. Get the video ID from the URL (e.g., https://www.youtube.com/watch?v=VIDEO_ID)
- * 3. In index.html, uncomment the video-wrapper section
- * 4. Replace VIDEO_ID with your actual YouTube video ID
- * 5. Comment out or remove the video-placeholder section
- *
- * Example:
- * <div class="video-wrapper">
- *     <iframe
- *         src="https://www.youtube.com/embed/dQw4w9WgXcQ"
- *         title="Як використовувати Schedulify"
- *         frameborder="0"
- *         allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
- *         allowfullscreen>
- *     </iframe>
- * </div>
- */
 
 // ==========================================
 // Accessibility: Skip to Content
