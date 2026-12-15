@@ -1,0 +1,6 @@
+# GitHub Pages publishes only the forwarding page (index.html in the repo root).
+# The real site in public/ is served by Cloudflare, see wrangler.jsonc.
+exclude:
+  - public
+  - README.md
+  - wrangler.jsonc

@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Schedulify — розклад для центрів, де з дітьми працює команда фахівців: уся сітка на одному екрані, підбір дітей у вільні вікна, сповіщення терапевтам і батькам, звіти й оплати.">
+    <meta name="keywords" content="розклад, центр розвитку дитини, терапевтичний центр, терапевт, заняття, скасування, оплати, батьки">
+    <title>Schedulify — Планування для терапевтичних центрів</title>
+    <link rel="canonical" href="https://schedulify.sbelei.com/">
+
+    <!-- Link previews in Viber, Telegram, Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://schedulify.sbelei.com/">
+    <meta property="og:title" content="Schedulify — розклад для терапевтичних центрів">
+    <meta property="og:description" content="Уся сітка на одному екрані, підбір дітей у вільні вікна, сповіщення терапевтам і батькам, звіти й оплати.">
+    <meta property="og:image" content="https://schedulify.sbelei.com/images/og-image.jpg">
+    <meta property="og:locale" content="uk_UA">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="images/favicon.ico">
+    <link rel="icon" type="image/png" sizes="192x192" href="images/demo-logo192.png">
+    <link rel="icon" type="image/png" sizes="512x512" href="images/demo-logo512.png">
+
+    <!-- Material Icons -->
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header / Navigation -->
+    <header class="header">
+        <nav class="nav container">
+            <div class="nav-brand">
+                <img src="images/demo-logo192.png" alt="Schedulify Logo" class="logo">
+                <span class="brand-name">Schedulify</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#showcase">Як виглядає</a></li>
+                <li><a href="#features">Можливості</a></li>
+                <li><a href="#how-it-works">Як працює</a></li>
+                <li><a href="#video">Відео</a></li>
+                <li><a href="#contact">Контакти</a></li>
+            </ul>
+            <button class="menu-toggle" id="menuToggle">
+                <span class="material-icons">menu</span>
+            </button>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">Менше хаосу в розкладі — менше пропущених сесій</h1>
+                <p class="hero-subtitle">Schedulify збирає розклад усіх фахівців центру на одному екрані, підказує, кого з дітей поставити у вільні вікна, і надсилає зміни терапевтам і батькам у телефон. Адміністратор менше часу проводить на дзвінках, а жодна заміна не губиться.</p>
+                <div class="hero-buttons">
+                    <a href="mailto:sergiy.beley@gmail.com?subject=Замовити%20демо%20Schedulify&body=Вітаю!%20Хочу%20побачити%20Schedulify%20наживо%20для%20свого%20центру." class="btn btn-primary">
+                        <span class="material-icons">event_available</span>
+                        Замовити демо
+                    </a>
+                    <a href="#showcase" class="btn btn-secondary">
+                        <span class="material-icons">visibility</span>
+                        Подивитись екрани
+                    </a>
+                </div>
+                <div class="hero-stores">
+                    <span class="hero-stores-label">Вже працюєте у Schedulify? Завантажте застосунок:</span>
+                    <div class="hero-stores-badges">
+                        <a href="https://apps.apple.com/ua/app/schedulify/id6759175440?l=uk" target="_blank" class="btn btn-appstore">
+                            <svg class="appstore-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 384 512"><path fill="currentColor" d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z"/></svg>
+                            App Store
+                        </a>
+                        <a href="https://play.google.com/store/apps/details?id=com.schedulify.mobile" target="_blank" class="btn btn-playstore">
+                            <svg class="playstore-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 512 512"><path fill="currentColor" d="M325.3 234.3L104.6 13l280.8 161.2-60.1 60.1zM47 0C34 6.8 25.3 19.2 25.3 35.3v441.3c0 16.1 8.7 28.5 21.7 35.3l256.6-256L47 0zm425.2 225.6l-58.9-34.1-65.7 64.5 65.7 64.5 60.1-34.1c18-14.3 18-46.5-1.2-60.8zM104.6 499l280.8-161.2-60.1-60.1L104.6 499z"/></svg>
+                            Google Play
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="browser-frame">
+                    <img src="images/web-schedule.webp" width="1600" height="1000" alt="«Загальний розклад»: заняття всіх фахівців центру за тиждень в одній сітці" class="app-shot">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Showcase Section: screenshots of the demo centre, all names are invented -->
+    <section id="showcase" class="showcase">
+        <div class="container">
+            <h2 class="section-title">Подивіться, як це виглядає</h2>
+            <p class="section-subtitle">Адміністратор працює з комп'ютера, а терапевти й батьки отримують розклад і сповіщення в телефон</p>
+
+            <div class="showcase-wide">
+                <figure class="showcase-item">
+                    <div class="browser-frame">
+                        <img src="images/web-matching.webp" width="1600" height="1000" loading="lazy" alt="Панель «Підбір візитів» поруч із розкладом: діти, яким бракує занять, їхні фахівці й зручний час" class="app-shot">
+                    </div>
+                    <figcaption>«Підбір візитів»: кому бракує занять і де є вільні вікна — поруч із розкладом</figcaption>
+                </figure>
+            </div>
+
+            <div class="showcase-grid">
+                <figure class="showcase-item">
+                    <div class="browser-frame">
+                        <img src="images/web-therapist-report.webp" width="1600" height="1000" loading="lazy" alt="Звіт по терапевтах за три тижні: проведені години, суми й скасування" class="app-shot">
+                    </div>
+                    <figcaption>Звіт по терапевтах: години, гроші й скасування — заздалегідь чи в день заняття</figcaption>
+                </figure>
+                <figure class="showcase-item">
+                    <div class="browser-frame">
+                        <img src="images/web-payments.webp" width="1600" height="1000" loading="lazy" alt="Оплати: нараховано, оплачено й баланс кожної дитини" class="app-shot">
+                    </div>
+                    <figcaption>Оплати: нарахування, внесені оплати й баланс кожної дитини</figcaption>
+                </figure>
+            </div>
+
+            <div class="showcase-phones">
+                <figure class="showcase-item">
+                    <div class="phone-frame">
+                        <img src="images/phone-parent.webp" width="600" height="1304" loading="lazy" alt="Розклад двох дітей у телефоні батьків" class="app-shot">
+                    </div>
+                    <figcaption>Розклад дітей у телефоні батьків</figcaption>
+                </figure>
+                <figure class="showcase-item">
+                    <div class="phone-frame">
+                        <img src="images/phone-notifications.webp" width="600" height="1304" loading="lazy" alt="Список сповіщень про опублікований і змінений розклад" class="app-shot">
+                    </div>
+                    <figcaption>Сповіщення, щойно розклад опублікували чи змінили</figcaption>
+                </figure>
+                <figure class="showcase-item">
+                    <div class="phone-frame">
+                        <img src="images/phone-therapist.webp" width="600" height="1304" loading="lazy" alt="Заняття терапевта на день у телефоні" class="app-shot">
+                    </div>
+                    <figcaption>День терапевта — усі заняття під рукою</figcaption>
+                </figure>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features">
+        <div class="container">
+            <h2 class="section-title">Що це дає вашому центру</h2>
+            <p class="section-subtitle">Не список функцій, а конкретні результати для власника, адміністратора й терапевтів</p>
+
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <span class="material-icons">calendar_month</span>
+                    </div>
+                    <h3 class="feature-title">Весь центр — на одному екрані</h3>
+                    <p class="feature-description">Розклад усіх фахівців в одній сітці: індивідуальні й парні заняття, відсутності дітей і терапевтів. Конфлікти видно одразу, без паперових таблиць і дзвінків навмання.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <span class="material-icons">person_search</span>
+                    </div>
+                    <h3 class="feature-title">Вільні вікна не пропадають</h3>
+                    <p class="feature-description">«Підбір візитів» показує дітей, яким бракує занять, і вільний час фахівців. Усі варіанти — одним списком поруч із розкладом.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <span class="material-icons">notifications_active</span>
+                    </div>
+                    <h3 class="feature-title">Зміни доходять до всіх</h3>
+                    <p class="feature-description">Опублікували розклад — і терапевти та батьки отримують сповіщення в телефон. Батьки бачать розклад своєї дитини в застосунку, а не в переписці.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <span class="material-icons">event_busy</span>
+                    </div>
+                    <h3 class="feature-title">Скасування під контролем</h3>
+                    <p class="feature-description">Видно, про які пропуски попередили заздалегідь, а які сталися в день заняття, і чи година пропала, чи її зайняла інша дитина.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <span class="material-icons">insights</span>
+                    </div>
+                    <h3 class="feature-title">Цифри замість відчуттів</h3>
+                    <p class="feature-description">Години кожного терапевта й візити кожної дитини за обраний період, заповненість розкладу по кожному фахівцю. Звіт по візитах вивантажується в Excel.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <span class="material-icons">payments</span>
+                    </div>
+                    <h3 class="feature-title">Оплати поруч із розкладом</h3>
+                    <p class="feature-description">Ціни занять, нарахування за проведені візити, оплати готівкою чи переказом і баланс кожної дитини. Касир працює у своєму розділі.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <span class="material-icons">admin_panel_settings</span>
+                    </div>
+                    <h3 class="feature-title">Кожен бачить своє</h3>
+                    <p class="feature-description">Власник, адміністратор, терапевт, касир і батьки мають власний доступ. Вхід через Google або Apple без окремих паролів, дані кожного центру відокремлені.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <span class="material-icons">history</span>
+                    </div>
+                    <h3 class="feature-title">Помилку легко виправити</h3>
+                    <p class="feature-description">Кожна зміна візитів записується в журнал. Якщо заняття пересунули помилково, дію можна скасувати й повернути все як було.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <span class="material-icons">phone_iphone</span>
+                    </div>
+                    <h3 class="feature-title">Розклад у кишені</h3>
+                    <p class="feature-description">Застосунок для iPhone та Android: терапевти й батьки бачать свій розклад, адміністратор додає й переносить заняття прямо з телефона. Розклад відкривається навіть без інтернету.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section id="how-it-works" class="how-it-works">
+        <div class="container">
+            <h2 class="section-title">Як це працює</h2>
+            <p class="section-subtitle">Три кроки від таблиці до розкладу, який бачить уся команда</p>
+
+            <div class="steps">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <div class="step-content">
+                        <div class="step-icon">
+                            <span class="material-icons">group_add</span>
+                        </div>
+                        <h3 class="step-title">Запросіть команду</h3>
+                        <p class="step-description">Терапевти, касир і батьки приєднуються за посиланням-запрошенням і входять через Google або Apple. Кожен одразу бачить лише своє.</p>
+                    </div>
+                </div>
+
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <div class="step-content">
+                        <div class="step-icon">
+                            <span class="material-icons">edit_calendar</span>
+                        </div>
+                        <h3 class="step-title">Складіть і опублікуйте розклад</h3>
+                        <p class="step-description">Розставте заняття в сітці, а «Підбір візитів» підкаже, кого поставити у вільні вікна. Після публікації всі отримають сповіщення.</p>
+                    </div>
+                </div>
+
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <div class="step-content">
+                        <div class="step-icon">
+                            <span class="material-icons">query_stats</span>
+                        </div>
+                        <h3 class="step-title">Ведіть тиждень і дивіться результат</h3>
+                        <p class="step-description">Відсутності, заміни й оплати записуються по ходу, а звіти показують години терапевтів, візити дітей і втрачений час.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Video Section -->
+    <section id="video" class="video-section">
+        <div class="container">
+            <h2 class="section-title">Schedulify за хвилину</h2>
+            <p class="section-subtitle">Коротке відео — як виглядає робота з розкладом у Schedulify</p>
+
+            <div class="video-container">
+                <div class="video-short">
+                    <iframe
+                        src="https://www.youtube.com/embed/Tmd8wsyRyyQ"
+                        title="Schedulify — промо"
+                        frameborder="0"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                        allowfullscreen>
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Benefits Section -->
+    <section class="benefits">
+        <div class="container">
+            <h2 class="section-title">Чому Schedulify?</h2>
+
+            <div class="benefits-grid">
+                <div class="benefit-item">
+                    <span class="material-icons">speed</span>
+                    <h3>Миттєво</h3>
+                    <p>Зміни в розкладі всі бачать одразу, без оновлення сторінки</p>
+                </div>
+                <div class="benefit-item">
+                    <span class="material-icons">translate</span>
+                    <h3>Українською</h3>
+                    <p>Інтерфейс, звіти й сповіщення — повністю українською</p>
+                </div>
+                <div class="benefit-item">
+                    <span class="material-icons">wifi_off</span>
+                    <h3>Без інтернету</h3>
+                    <p>Розклад у телефоні відкривається навіть без зв'язку</p>
+                </div>
+                <div class="benefit-item">
+                    <span class="material-icons">devices</span>
+                    <h3>На всіх пристроях</h3>
+                    <p>Браузер на комп'ютері й застосунок для iPhone та Android</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta">
+        <div class="container">
+            <div class="cta-content">
+                <h2 class="cta-title">Покажу, як це працюватиме у вашому центрі</h2>
+                <p class="cta-subtitle">20 хвилин наживо, без презентацій і зобов'язань — побачите свій розклад у Schedulify</p>
+                <a href="mailto:sergiy.beley@gmail.com?subject=Замовити%20демо%20Schedulify&body=Вітаю!%20Хочу%20побачити%20Schedulify%20наживо%20для%20свого%20центру." class="btn btn-light">
+                    <span class="material-icons">event_available</span>
+                    Замовити демо
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Замовити демо або поставити питання</h2>
+            <p class="section-subtitle">Напишіть — домовимось про 20-хвилинний показ наживо у зручний для вас час</p>
+
+            <div class="contact-info">
+                <div class="contact-item">
+                    <span class="material-icons">email</span>
+                    <div class="contact-details">
+                        <h3>Email</h3>
+                        <p><a href="mailto:sergiy.beley@gmail.com">sergiy.beley@gmail.com</a></p>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <span class="material-icons">description</span>
+                    <div class="contact-details">
+                        <h3>Політика конфіденційності</h3>
+                        <p><a href="https://crc83.github.io/schedulify-privacy/" target="_blank">Переглянути політику</a></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <img src="images/demo-logo192.png" alt="Schedulify" class="footer-logo">
+                    <p class="footer-tagline">Планування для терапевтичних центрів</p>
+                </div>
+                <div class="footer-links">
+                    <a href="#features">Можливості</a>
+                    <a href="#how-it-works">Як працює</a>
+                    <a href="#video">Відео</a>
+                    <a href="#contact">Контакти</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Schedulify. Всі права захищено.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>

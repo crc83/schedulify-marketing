@@ -1,0 +1,14 @@
+// Cloudflare Worker that serves the landing page as static files.
+// Workers Builds deploys it with `npx wrangler deploy` on every push to main.
+{
+  "name": "schedulify-marketing",
+  "compatibility_date": "2026-12-15",
+  // Only public/ is uploaded and served; README and editor files stay private.
+  "assets": {
+    "directory": "./public/",
+    "not_found_handling": "404-page"
+  },
+  // Deploy creates the DNS record and the certificate for the subdomain.
+  "routes": [{ "pattern": "schedulify.sbelei.com", "custom_domain": true }],
+  "workers_dev": false
+}

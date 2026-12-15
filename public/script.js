@@ -142,10 +142,3 @@ document.addEventListener('DOMContentLoaded', function() {
 
     document.body.insertBefore(skipLink, document.body.firstChild);
 });
-
-// ==========================================
-// Console Easter Egg
-// ==========================================
-console.log('%c🚀 Schedulify', 'font-size: 24px; font-weight: bold; color: #7092bf;');
-console.log('%cПланування для терапевтичних клінік', 'font-size: 14px; color: #6c757d;');
-console.log('%cЗацікавлені в розробці? Перегляньте код на GitHub!', 'font-size: 12px; color: #2c3e50;');
