@@ -11,6 +11,7 @@
 public/             усе, що бачить відвідувач (і тільки це завантажується в Cloudflare)
   index.html        сторінка
   404.html          сторінка «не знайдено»
+  privacy/          політика конфіденційності (англійською), адреса /privacy/
   styles.css        стилі; кольори в :root (основний #7092bf)
   script.js         мобільне меню, плавна прокрутка, анімації
   images/           логотипи, favicon, скриншоти, og-image.jpg для прев'ю посилань
@@ -56,4 +57,6 @@ GitHub Pages не вміє справжню переадресацію (301), т
 
 ## Політика конфіденційності
 
-Окремий репозиторій `schedulify-privacy`, адреса https://crc83.github.io/schedulify-privacy/
+Сторінка англійською в `public/privacy/index.html`, адреса https://schedulify.sbelei.com/privacy/.
+Стара адреса https://crc83.github.io/schedulify-privacy/ (репозиторій `schedulify-privacy`)
+переспрямовує сюди.
