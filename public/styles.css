@@ -169,15 +169,15 @@ ul {
     color: white;
 }
 
-/* The hero background is the brand colour, so the outline button turns white there. */
+/* The hero background is the brand colour, so there the outline button takes the dark text colour. */
 .hero .btn-secondary {
-    color: white;
-    border-color: white;
+    color: var(--text-dark);
+    border-color: var(--text-dark);
 }
 
 .hero .btn-secondary:hover {
-    background: white;
-    color: var(--primary-color);
+    background: var(--text-dark);
+    color: white;
 }
 
 .btn-appstore {
