@@ -169,6 +169,17 @@ ul {
     color: white;
 }
 
+/* The hero background is the brand colour, so the outline button turns white there. */
+.hero .btn-secondary {
+    color: white;
+    border-color: white;
+}
+
+.hero .btn-secondary:hover {
+    background: white;
+    color: var(--primary-color);
+}
+
 .btn-appstore {
     background: #000;
     color: white;
