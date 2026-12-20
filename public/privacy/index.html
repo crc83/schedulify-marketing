@@ -599,7 +599,7 @@
                 </div>
                 <div class="meta-item">
                     <span class="material-icons">update</span>
-                    <span>Last Updated: December 19, 2026</span>
+                    <span>Last Updated: December 21, 2026</span>
                 </div>
             </div>
         </div>
@@ -628,6 +628,16 @@
 
                 <h3 class="section-subtitle">Schedule & Absence Data</h3>
                 <p>We store data you enter into the App, including your therapy schedules, absence records, therapist availability, and related organizational information. This data is essential for the App's core functionality.</p>
+
+                <h3 class="section-subtitle">Therapist Photos</h3>
+                <p>An organization's administrators may add a photo of a therapist, so that children can recognise who their session is with. Schedulify asks administrators to add a photo only with the therapist's consent. The photo is cropped to a square and stored in our database as one small JPEG image, at most 100 kB.</p>
+                <p>The photo is shown only to:</p>
+                <ul>
+                    <li>the administrators and owners of that organization, and the Schedulify developer;</li>
+                    <li>parents and children who have a session with that therapist on a published day of the current or the next week, in their schedule.</li>
+                </ul>
+                <p>No one else, and no other organization, receives it. Parents and children can turn the photos off in their profile; while they are off, Schedulify does not request any photo.</p>
+                <p>The photo is erased when an administrator removes or replaces it, or deletes the therapist, and it does not come back if the therapist is restored. Adding, replacing and removing a photo is recorded in the organization's journal of operations with the therapist's name, but without the image. The image is kept out of our server logs. We never use the picture of a Google or Apple account as a therapist's photo. A therapist who wants their photo removed can ask their organization's administrator, or contact us.</p>
 
                 <h3 class="section-subtitle">Push Notification Token</h3>
                 <p>If you enable push notifications, we collect a device token, issued through our push delivery service Expo, to deliver notifications to your device. This allows us to send you schedule updates, absence alerts, and other important information in real-time.</p>
@@ -662,6 +672,7 @@
                 <ul>
                     <li><strong>Authenticate your identity</strong> and provide access to your account</li>
                     <li><strong>Display and sync</strong> your personal schedule and absence data</li>
+                    <li><strong>Help children recognise their therapist</strong> by showing the therapist's photo in the schedule of the families they work with</li>
                     <li><strong>Send relevant push notifications</strong> such as schedule changes and reminders</li>
                     <li><strong>Show your organization's administrators</strong> whether a therapist has received and opened the latest version of their schedule</li>
                     <li><strong>Provide support and keep the App compatible</strong> by knowing which App versions, devices and operating systems are in use and when a client last connected</li>
@@ -780,20 +791,6 @@
                 </div>
                 <a href="https://www.anthropic.com/legal/privacy" target="_blank" rel="noopener">
                     View Anthropic Privacy Policy
-                    <span class="material-icons">open_in_new</span>
-                </a>
-            </div>
-
-            <div class="service">
-                <div class="service-name">
-                    <span class="material-icons">table_chart</span>
-                    Google Sheets (Google LLC)
-                </div>
-                <div class="service-desc">
-                    Used only to import a schedule that an organization kept in a Google spreadsheet. When an administrator starts the import, our server reads the spreadsheet, with the names of therapists and children and their time slots, through the Google Sheets API using a service account. Nothing is written back to Google.
-                </div>
-                <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">
-                    View Google Privacy Policy
                     <span class="material-icons">open_in_new</span>
                 </a>
             </div>
