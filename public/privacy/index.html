@@ -599,7 +599,7 @@
                 </div>
                 <div class="meta-item">
                     <span class="material-icons">update</span>
-                    <span>Last Updated: December 15, 2026</span>
+                    <span>Last Updated: December 19, 2026</span>
                 </div>
             </div>
         </div>
@@ -624,13 +624,13 @@
             </h2>
             <div class="card">
                 <h3 class="section-subtitle">Account Information</h3>
-                <p>When you sign in via Google, we receive your name and email address from your Google account. This information is used to identify you and provide access to your personal account within the App.</p>
+                <p>When you sign in with Google or Apple, we receive your name and email address from that account. This information is used to identify you and provide access to your personal account within the App.</p>
 
                 <h3 class="section-subtitle">Schedule & Absence Data</h3>
                 <p>We store data you enter into the App, including your therapy schedules, absence records, therapist availability, and related organizational information. This data is essential for the App's core functionality.</p>
 
                 <h3 class="section-subtitle">Push Notification Token</h3>
-                <p>If you enable push notifications, we collect a device token to deliver notifications to your device. This allows us to send you schedule updates, absence alerts, and other important information in real-time.</p>
+                <p>If you enable push notifications, we collect a device token, issued through our push delivery service Expo, to deliver notifications to your device. This allows us to send you schedule updates, absence alerts, and other important information in real-time.</p>
 
                 <h3 class="section-subtitle">Device and Connection Information</h3>
                 <p>While you are signed in, the App and the web version periodically report to our server that you are connected. For each kind of client you use (mobile app or web browser) we keep only the latest values of:</p>
@@ -645,6 +645,9 @@
 
                 <h3 class="section-subtitle">Diagnostic and Performance Data</h3>
                 <p>To find and fix errors, crashes and slow responses, the App, the web version and our server automatically send technical diagnostic data to two monitoring services, New Relic and Sentry. This includes error and crash reports, how long screens, pages and requests take, your device model, operating system and App version, and your internal Schedulify user ID and the ID of your organization. Our server logs, which are sent to New Relic, can also contain the content of requests, such as the names and schedule details you enter. If you report a bug from within the App, your message, name and email address are sent to Sentry. What each service receives is described under Third-Party Services below.</p>
+
+                <h3 class="section-subtitle">Feedback and Bug Reports</h3>
+                <p>When you send feedback from the App, either an idea or a bug report, we store your message, the kind of feedback, your name, email address and role, the App version, platform, operating system version and device model, and a screenshot if you attach one. Only the Schedulify developer can read feedback; we use it to reply to you and to fix problems. Bug reports are also sent to Sentry, as described under Third-Party Services.</p>
             </div>
         </section>
 
@@ -694,6 +697,20 @@
 
             <div class="service">
                 <div class="service-name">
+                    <span class="material-icons">login</span>
+                    Sign in with Apple (Apple Inc.)
+                </div>
+                <div class="service-desc">
+                    Used for secure authentication. When you sign in with Apple, we receive an Apple user identifier and the email address you choose to share, which can be an Apple private relay address instead of your own. Apple shares your name only the first time you sign in, and only if you allow it.
+                </div>
+                <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">
+                    View Apple Privacy Policy
+                    <span class="material-icons">open_in_new</span>
+                </a>
+            </div>
+
+            <div class="service">
+                <div class="service-name">
                     <span class="material-icons">dns</span>
                     Railway (Railway Corporation)
                 </div>
@@ -708,14 +725,75 @@
 
             <div class="service">
                 <div class="service-name">
+                    <span class="material-icons">public</span>
+                    Vercel (Vercel Inc.)
+                </div>
+                <div class="service-desc">
+                    Hosts the files of the web version and the invitation links you may receive. When you open the web version or an invitation link, Vercel receives the technical details of that request, such as your IP address, your browser's user agent and the address you opened. Your account and schedule data does not pass through Vercel: the web version loads it directly from our server.
+                </div>
+                <a href="https://vercel.com/legal/privacy-notice" target="_blank" rel="noopener">
+                    View Vercel Privacy Notice
+                    <span class="material-icons">open_in_new</span>
+                </a>
+            </div>
+
+            <div class="service">
+                <div class="service-name">
+                    <span class="material-icons">notifications_active</span>
+                    Expo (650 Industries, Inc.)
+                </div>
+                <div class="service-desc">
+                    <p>Delivers push notifications and updates of the mobile App.</p>
+                    <ul>
+                        <li><strong>Push notifications:</strong> the App obtains its push token from Expo, and our server sends each notification through Expo's push service, which passes it on to Apple Push Notification service on iPhone and iPad or to Firebase Cloud Messaging on Android. Expo receives your push token and the content of each notification, which can include names, birthdays and schedule changes.</li>
+                        <li><strong>App updates:</strong> when the App starts, it asks Expo whether a newer version of its code is available, sending the platform, the App version and a random installation identifier.</li>
+                    </ul>
+                </div>
+                <a href="https://expo.dev/privacy" target="_blank" rel="noopener">
+                    View Expo Privacy Policy
+                    <span class="material-icons">open_in_new</span>
+                </a>
+            </div>
+
+            <div class="service">
+                <div class="service-name">
                     <span class="material-icons">cloud</span>
                     Firebase Cloud Messaging (Google LLC)
                 </div>
                 <div class="service-desc">
-                    Used only to deliver push notifications to Android devices. It receives your device's push token and the content of each notification. Your Schedulify data is not stored in Firebase.
+                    Used only to deliver push notifications to Android devices. It receives your device's push token and the content of each notification from Expo. Your Schedulify data is not stored in Firebase.
                 </div>
                 <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">
                     View Firebase Privacy Policy
+                    <span class="material-icons">open_in_new</span>
+                </a>
+            </div>
+
+            <div class="service">
+                <div class="service-name">
+                    <span class="material-icons">smart_toy</span>
+                    Anthropic (Anthropic, PBC)
+                </div>
+                <div class="service-desc">
+                    <p>Powers the optional AI scheduling assistant in the web version. We turn it on only for an organization that asks for it, using that organization's own Anthropic API key, and only the organization's administrators can use it.</p>
+                    <p>When an administrator writes to the assistant, the message, the earlier messages of the same conversation and the schedule data the assistant looks up to answer, such as the names of children and therapists, free time slots and visits, are sent to Anthropic's Claude model. Our server does not keep a history of these conversations.</p>
+                </div>
+                <a href="https://www.anthropic.com/legal/privacy" target="_blank" rel="noopener">
+                    View Anthropic Privacy Policy
+                    <span class="material-icons">open_in_new</span>
+                </a>
+            </div>
+
+            <div class="service">
+                <div class="service-name">
+                    <span class="material-icons">table_chart</span>
+                    Google Sheets (Google LLC)
+                </div>
+                <div class="service-desc">
+                    Used only to import a schedule that an organization kept in a Google spreadsheet. When an administrator starts the import, our server reads the spreadsheet, with the names of therapists and children and their time slots, through the Google Sheets API using a service account. Nothing is written back to Google.
+                </div>
+                <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">
+                    View Google Privacy Policy
                     <span class="material-icons">open_in_new</span>
                 </a>
             </div>
@@ -777,7 +855,7 @@
                 <p>Our security measures include:</p>
                 <ul>
                     <li>Encrypted data transmission using HTTPS/SSL</li>
-                    <li>Secure authentication via Google Sign-In</li>
+                    <li>Secure authentication via Google Sign-In or Sign in with Apple</li>
                     <li>Regular security updates and monitoring</li>
                     <li>Access controls and permission-based data access</li>
                 </ul>
